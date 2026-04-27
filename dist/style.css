@@ -1,0 +1,107 @@
+body {
+  background: linear-gradient(180deg, #000000 0%, #8B0000 50%, #8B4000 100%);
+  background-size: 100% 200% ; 
+  background-attachment: fixed;
+  font-family: Courier New, sans-serif;
+  color: #FF9900;
+}
+h1, h3 {
+    color: red;
+    font-family: Impact, "Arial Black", sans-serif
+}
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Creates 3 equal-width columns */
+  gap: 16px;
+} 
+
+h1 {
+  font-size: 75px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+p {
+  
+  font-size: 25px;
+}
+.hero-content h1 {
+  font-size: 80px;
+  margin: 0;
+  
+
+  color: #8B0000; 
+  
+ 
+  text-shadow: 
+    4px 4px 15px #000000, 
+    -4px -4px 15px #000000,
+    0px 0px 25px #000000;
+
+  -webkit-background-clip: initial;
+  -webkit-text-fill-color: initial;
+  
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.hero-section {
+  position: relative;
+  height: 80vh; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 3px solid #ff4b2b;
+  margin-bottom: 40px;
+  
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                    url('https://static.vecteezy.com/system/resources/thumbnails/002/393/727/small/gradient-red-background-free-vector.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.hero-content {
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 75px;
+  margin: 0;
+  text-shadow: 0 0 20px #ff4b2b, 0 0 40px #000; /* Red neon glow */
+  background: linear-gradient(to right, #ff4b2b, #ffb88c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+  .subscribe-btn {
+  background: linear-gradient(to right, red, black, red 50%, orange 100%);
+  background-size: 200% 100%;
+  background-position: 0% 0%;
+  text-align: center;
+  color: white;
+  padding: 30px 60px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  
+  /* Smooth transition for the hover effect */
+  transition: background-position 0.6s ease-in-out;
+}
+
+.subscribe-btn:hover {
+  /* Shifts the background to show Black sliding into Red */
+  background-position: 100% 0%;
+}
+a {
+    text-decoration: none; 
+    color: inherit; 
+}
